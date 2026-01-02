@@ -8,7 +8,7 @@ Sistema inteligente de análise financeira com Machine Learning, Databricks e De
 [![Databricks Notebooks](https://img.shields.io/badge/Databricks-Notebooks-FF3621?logo=databricks)](https://github.com/AndreBomfim99/contabilidade-ml-databricks)
 [![Streamlit App](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit)](https://seu-app.streamlit.app/)
 
-> **🔗 Notebooks Databricks:** Este é o repositório da aplicação local. Para acessar os notebooks Databricks (pipelines de dados e modelos ML), visite: [contabilidade-ml-databricks](https://github.com/AndreBomfim99/contabilidade-ml-databricks)
+> **🔗 Notebooks Databricks:** Este é o repositório da aplicação local. Todo o trabalho foi feito em outro repositório commitado diretamente do Databricks. Para acessar esse repositório no qual estão os notebooks Databricks (pipelines de dados e modelos ML), visite: [contabilidade-ml-databricks](https://github.com/AndreBomfim99/contabilidade-ml-databricks)
 
 
 ## Objetivo
